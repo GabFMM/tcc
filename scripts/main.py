@@ -70,6 +70,9 @@ def analisarSexo(df: pd.DataFrame):
 
     print(atendimentos)
 
+def analisarDescricaoCID(df: pd.DataFrame):
+    print(df["Descrição do CID"].value_counts())
+
 if __name__ == "__main__":
     df = pd.read_csv(
         "data/2026-12-06_Sistema_E-Saude_Medicos_-_Base_de_Dados.csv",
@@ -78,4 +81,4 @@ if __name__ == "__main__":
         low_memory=False
     )
 
-    analisarSexo(df)
+    analisarDescricaoCID(df)
